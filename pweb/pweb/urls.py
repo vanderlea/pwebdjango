@@ -23,4 +23,7 @@ urlpatterns = [
     path('', views.index, name='index'),
     path('sobre/', views.sobre, name='sobre'),
     path('entre-em-contato/', views.contato, name='entre_em_contato'),
+    
+    path('perfil/<str:usuario>/', views.perfil, name='perfil'),
+    path('diasemana/<int:dia>/', views.diasemana, name='diasemana'),
 ]
