@@ -4,14 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block titulo %} Título do template {% endblock %}</title>
+    <link href="https://jsdelivr.net" rel="stylesheet">
 </head>
-<body>
-    <nav>
+<body class="container mt-3">
+    <nav class="mb-4">
         <a href="{% url 'index' %}">Home</a> |
         <a href="{% url 'sobre' %}">Sobre</a> |
         <a href="{% url 'entre_em_contato' %}">Contato</a> |
-        <a href="{% url 'perfil' usuario=usuario %}">Perfil</a> |
-        <a href="{% url 'diasemana' dia=1 %}">Dia da Semana</a>
+        <a href="{% url 'perfil' usuario=usuario|default:'visitante' %}">Perfil</a> |
+        <a href="{% url 'diasemana' dia=1 %}">Dia da Semana</a> |
+        <a href="{% url 'ajuda' %}">Ajuda</a>
     </nav>
 
     <main>
